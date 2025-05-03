@@ -1,6 +1,3 @@
-# THIS IS A STUB
-This article is a stub. (unfinished)
-
 ## Preparation - Installing Python
 Download Python from [here](https://python.org/downloads).
 
@@ -48,3 +45,5 @@ If an error like this appears, then make sure you are in the right directory.
 
 ## Congrats!
 If nothing went wrong, then congrats! You successfully installed the dependencies!
+
+If you wanna know how to use the program, go to [Usage](https://github.com/saladhub/SpeedyCollabPlus/wiki/Usage).
