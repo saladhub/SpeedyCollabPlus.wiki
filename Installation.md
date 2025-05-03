@@ -2,8 +2,7 @@
 This article is a stub. (unfinished)
 
 ## Preparation - Installing Python
-Download Python from [here](https://python
-org/downloads).
+Download Python from [here](https://python.org/downloads).
 
 Version 3.13.x is recommended.
 
@@ -13,7 +12,7 @@ Version 3.13.x is recommended.
 
 ## Step 1 - Downloading the source code
 
-Download a version (the latest one is recommended) from [here](https://github/saladhub/SpeedyCollabPlus/releases).
+Download a version (the latest one is recommended) from [here](https://github.com/saladhub/SpeedyCollabPlus/releases).
 
 ## Step 2 - Installing the dependencies
 
