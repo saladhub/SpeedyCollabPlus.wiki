@@ -1,4 +1,4 @@
-This page might be outdated since it is currently intended for v2.0.0.
+This page might be outdated since it is currently intended for v2.5.0.
 
 # Starting up
 To start the program, type this:
@@ -17,8 +17,11 @@ You should see a window like this.
 ## Font settings 
 
 - Set Number Font Color - Changes the font color, "Random" randomizes the color.
+- Text Position - Self-explanatory.
 - Select Font - Self-explanatory.
 - Adjust Font Size - Self-explanatory.
+- Enable Last Iteration Message - Enables the last iteration message.
+- Custom Last Iteration Message - Allows you to change the last iteration message.
 
 ## Number settings
 
